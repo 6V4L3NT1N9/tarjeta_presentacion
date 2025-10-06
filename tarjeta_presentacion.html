@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tarjeta de Presentación - Diego Valentín Loyola Ayala</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+    :root {
+      --color-fondo: #101014;
+      --color-principal: #2f80ed;
+      --color-secundario: #56ccf2;
+      --color-texto: #f9f9f9;
+      --color-hover: #1e1e22;
+    }
+
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle at center, #141419, #0a0a0d);
+      font-family: 'Poppins', sans-serif;
+      color: var(--color-texto);
+    }
+
+    .tarjeta {
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 20px;
+      padding: 45px 55px;
+      width: 380px;
+      text-align: center;
+      box-shadow: 0 0 25px rgba(0, 0, 0, 0.6);
+      animation: aparecer 0.9s ease;
+      transition: all 0.3s ease;
+    }
+
+    .tarjeta:hover {
+      transform: scale(1.03);
+      box-shadow: 0 0 35px rgba(86, 204, 242, 0.4);
+    }
+
+    .foto {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      margin: 0 auto 15px;
+      border: 3px solid var(--color-secundario);
+      overflow: hidden;
+      box-shadow: 0 0 15px rgba(86, 204, 242, 0.5);
+    }
+
+    .foto img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .nombre {
+      font-size: 1.7rem;
+      font-weight: 600;
+      color: var(--color-secundario);
+      margin-bottom: 6px;
+    }
+
+    .facultad {
+      font-size: 0.95rem;
+      color: #ccc;
+      margin-bottom: 18px;
+    }
+
+    .linea {
+      width: 70%;
+      height: 2px;
+      background: linear-gradient(to right, var(--color-principal), var(--color-secundario));
+      margin: 10px auto 20px;
+      border-radius: 2px;
+    }
+
+    .contacto {
+      font-size: 0.9rem;
+      color: #ddd;
+      margin-bottom: 20px;
+    }
+
+    .contacto a {
+      color: var(--color-secundario);
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .contacto a:hover {
+      color: var(--color-principal);
+    }
+
+    .redes {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      margin-top: 15px;
+      margin-bottom: 20px;
+    }
+
+    .icono {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: var(--color-hover);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.3s ease;
+      cursor: pointer;
+    }
+
+    .icono:hover {
+      background: var(--color-principal);
+      transform: translateY(-5px);
+    }
+
+    .icono img {
+      width: 22px;
+      height: 22px;
+      filter: invert(1);
+      transition: all 0.3s ease;
+    }
+
+    .icono:hover img {
+      filter: invert(0);
+    }
+
+    .qr {
+      margin-top: 15px;
+      animation: pulso 3s infinite ease-in-out;
+    }
+
+    .qr img {
+      width: 110px;
+      height: 110px;
+      border-radius: 10px;
+      border: 2px solid var(--color-secundario);
+      box-shadow: 0 0 15px rgba(86, 204, 242, 0.3);
+      transition: 0.3s;
+    }
+
+    .qr img:hover {
+      transform: scale(1.1);
+      box-shadow: 0 0 25px rgba(86, 204, 242, 0.6);
+    }
+
+    footer {
+      margin-top: 25px;
+      font-size: 0.75rem;
+      color: #aaa;
+    }
+
+    @keyframes aparecer {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes pulso {
+      0%, 100% { transform: scale(1); opacity: 0.9; }
+      50% { transform: scale(1.05); opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="tarjeta">
+    <div class="foto">
+      <img src="https://cdn-icons-png.flaticon.com/512/147/147144.png" alt="Foto de perfil">
+    </div>
+
+    <h1 class="nombre">Diego Valentín Loyola Ayala</h1>
+    <p class="facultad">Facultad de Letras y Comunicación</p>
+    <div class="linea"></div>
+
+    <div class="contacto">
+      <p>📧 <a href="mailto:dloyola@ucol.mx">dloyola@ucol.mx</a></p>
+    </div>
+
+    <div class="redes">
+      <a class="icono" href="https://www.instagram.com/dvloyola" target="_blank" title="Instagram">
+        <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram">
+      </a>
+      <a class="icono" href="https://x.com/DValentinLA" target="_blank" title="X (Twitter)">
+        <img src="https://cdn-icons-png.flaticon.com/512/5968/5968958.png" alt="X">
+      </a>
+    </div>
+
+    <div class="qr">
+      <!-- QR generado desde QR Code API -->
+      <a href="https://dvalentinla.github.io/tarjeta_presentacion" target="_blank">
+        <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://dvalentinla.github.io/tarjeta_presentacion" alt="Código QR">
+      </a>
+    </div>
+
+    <footer>© 2025 Diego Valentín Loyola Ayala — Todos los derechos reservados</footer>
+  </div>
+
+</body>
+</html>
